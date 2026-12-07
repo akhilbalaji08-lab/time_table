@@ -236,7 +236,7 @@ Execute the program using runserver command.
 </html>
 ```
 # OUTPUT
-[text](README.md)
+time_table/Screenshot 2026-12-07 082027.png
 
 
 
