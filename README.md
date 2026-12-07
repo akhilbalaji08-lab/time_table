@@ -236,12 +236,7 @@ Execute the program using runserver command.
 </html>
 ```
 # OUTPUT
-time_table/Screenshot 2026-12-07 082027.png
-
-
-
-
-
+![alt text](<Screenshot 2026-12-07 082027.png>)
 # RESULT
 The program for creating slot timetable using basic HTML tags is executed successfully.
 
